@@ -1,0 +1,55 @@
+:root {
+  --bg: #fafaf9;
+  --fg: #1c1917;
+  --muted: #78716c;
+  --line: #e7e5e4;
+  --card: #ffffff;
+  --accent: #2563eb;
+  --danger: #dc2626;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-decoration: none; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 1.75rem; margin: 0 0 8px; }
+.muted { color: var(--muted); }
+.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 20px; border-bottom: 1px solid var(--line); background: var(--card);
+}
+.nav nav { display: flex; align-items: center; gap: 16px; }
+.brand { font-weight: 700; color: var(--fg); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px;
+}
+.stack { display: flex; flex-direction: column; gap: 12px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 0.9rem; }
+input, textarea {
+  font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: #fff;
+}
+textarea { min-height: 70px; resize: vertical; }
+button, .button {
+  font: inherit; cursor: pointer; border: 0; border-radius: 6px; padding: 8px 14px;
+  background: var(--accent); color: #fff; display: inline-block;
+}
+.button.small { padding: 5px 10px; font-size: 0.9rem; }
+button.link { background: none; color: var(--accent); padding: 0; }
+button.secondary { background: #f5f5f4; color: var(--fg); border: 1px solid var(--line); }
+button.danger { background: none; color: var(--danger); padding: 0; }
+.error { color: var(--danger); margin: 0; }
+.auth { max-width: 380px; margin: 40px auto; }
+.note { display: flex; justify-content: space-between; gap: 12px; }
+.note h3 { margin: 0 0 4px; font-size: 1rem; }
+.note p { margin: 0; white-space: pre-wrap; color: var(--muted); }
+.row { display: flex; gap: 10px; align-items: center; }
+.doc {
+  white-space: pre-wrap; font: 0.92rem/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; margin: 0;
+}
+footer.site { max-width: 720px; margin: 0 auto; padding: 0 20px 40px; font-size: 0.9rem; }
+table { border-collapse: collapse; width: 100%; }
+td, th { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); font-size: 0.92rem; }
+code.key { display: block; padding: 10px; background: #f5f5f4; border-radius: 6px; word-break: break-all; }
